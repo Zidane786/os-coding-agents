@@ -156,6 +156,7 @@ If you just want to **build your own agent**, follow the [shortcut path](#if-you
 | [03_architecture_decisions.md](./15_build_your_own/03_architecture_decisions.md) | Every design choice you'll face, what Kimi chose, and simpler alternatives |
 | [04_common_pitfalls.md](./15_build_your_own/04_common_pitfalls.md) | 6 pitfalls to avoid: infinite loops, context overflow, security, path safety, streaming, errors |
 | [05_key_lessons.md](./15_build_your_own/05_key_lessons.md) | 6 key lessons from studying this codebase + skills you'll need |
+| [06_techstack_by_language.md](./15_build_your_own/06_techstack_by_language.md) | Complete package comparison for Python, Go, and TypeScript — every library you need to build in your language of choice |
 
 ---
 
@@ -210,6 +211,7 @@ If you just want to **build your own agent**, follow the [shortcut path](#if-you
 | 44 | [15_build_your_own/03_architecture_decisions.md](./15_build_your_own/03_architecture_decisions.md) | Design choices with alternatives |
 | 45 | [15_build_your_own/04_common_pitfalls.md](./15_build_your_own/04_common_pitfalls.md) | 6 mistakes to avoid when building agentic CLIs |
 | 46 | [15_build_your_own/05_key_lessons.md](./15_build_your_own/05_key_lessons.md) | 6 key lessons + skills you'll need |
+| 47 | [15_build_your_own/06_techstack_by_language.md](./15_build_your_own/06_techstack_by_language.md) | Tech stack for Python, Go, and TypeScript — every package you need |
 
 ---
 
@@ -223,9 +225,9 @@ If your goal is to build your own agentic coding CLI, here's the **shortcut path
 4. **[04_tool_system/01_how_tools_are_defined.md](./04_tool_system/01_how_tools_are_defined.md)** — Understand how to define tools
 5. **[05_file_editing_and_diff/01_string_replacement_editing.md](./05_file_editing_and_diff/01_string_replacement_editing.md)** — The killer feature: editing code
 6. **[06_permission_system/01_how_approvals_work.md](./06_permission_system/01_how_approvals_work.md)** — Safety is not optional
-7. **[15_build_your_own/](./15_build_your_own/)** — All 5 files: MVA code, what to add, decisions, pitfalls, lessons
+7. **[15_build_your_own/](./15_build_your_own/)** — All 6 files: MVA code, what to add, decisions, pitfalls, lessons, and tech stack by language (Python/Go/TypeScript)
 
-That's 11 files instead of 46. You can always come back for deeper dives later.
+That's 12 files instead of 47. You can always come back for deeper dives later.
 
 ---
 

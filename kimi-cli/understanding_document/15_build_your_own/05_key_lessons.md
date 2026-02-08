@@ -129,4 +129,6 @@ Start with the [minimum viable agent](./01_minimum_viable_agent.md). Get it work
 
 ---
 
+**Next:** [06_techstack_by_language.md](./06_techstack_by_language.md) --- Complete package comparison for Python, Go, and TypeScript
+
 **Back to:** [../INDEX.md](../INDEX.md) --- Master navigation
